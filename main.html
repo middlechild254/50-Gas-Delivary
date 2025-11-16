@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>50% Discount — Gas Delivery</title>
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <div class="brand-name">50% Discount</div>
+      <div class="brand-tag">Fast • Safe • Affordable</div>
+    </div>
+    <nav class="nav">
+      <a href="#order" class="nav-link">Order</a>
+      <a href="#how" class="nav-link">How</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+<section class="hero">
+
+  <div class="hero-left">
+    <h1>Gas delivered to your door — Jomoko, Thika & Garissa Rd</h1>
+    <p class="lead">50% off your first order. Pin your location, place order — we’ll deliver.</p>
+  </div>
+
+  <div class="hero-right card">
+    <div class="card-header"><strong>Quick Order</strong></div>
+
+    <form id="order" class="order-form">
+
+      <label>Full name
+        <input type="text" name="name" id="name" required>
+      </label>
+
+      <label>Delivery address
+        <input type="text" name="address" id="address" required>
+      </label>
+
+      <div class="pin-controls">
+        <button type="button" id="pin-location" class="btn-pin">📍 Pin My Location</button>
+        <span id="pin-status" class="pin-status">No location pinned</span>
+      </div>
+
+      <div id="map-preview" class="map-preview"></div>
+
+      <div class="form-row">
+        <label>Cylinder size
+          <select name="size" id="size" required>
+            <option value="6kg">6 kg</option>
+            <option value="12.5kg" selected>12.5 kg</option>
+            <option value="15kg">15 kg</option>
+          </select>
+        </label>
+
+        <label>Quantity
+          <input type="number" name="qty" id="qty" min="1" value="1" required>
+        </label>
+      </div>
+
+      <label>Phone (customer)
+        <input type="tel" name="phone" id="phone" placeholder="+254 7xx xxx xxx" required>
+      </label>
+
+      <div class="form-actions">
+        <button type="submit" class="btn-primary full">Place order — 50% off</button>
+      </div>
+
+    </form>
+  </div>
+
+</section>
+
+<section id="how" class="how">
+  <h2>How it works</h2>
+  <p>Pin location → Fill details → Place order. WhatsApp opens with your order for our dispatch to confirm.</p>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <p>Phone: +254 734272801 • Email: support@50discount.co.ke</p>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <small>© <span id="year"></span> 50% Discount</small>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+
+</body>
+</html>
